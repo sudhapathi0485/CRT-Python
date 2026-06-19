@@ -34,7 +34,7 @@ Node2.next=Node3
 print(Node1.next.data)
 print(Node2.next.data)
 print(Node3.next.data)'''
-
+'''
 l1=[2,6,4,7,1]
 class Node:
     def __init__(self,data):
@@ -53,5 +53,7 @@ def createlist(l1):
             temp=newNode
 
     return head
-createlist(l1) 
-        
+createlist(l1) '''
+
+nums = [10, 20, 30] 
+nums.remove(50)
